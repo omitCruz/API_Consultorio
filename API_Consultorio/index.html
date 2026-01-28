@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Control de Pacientes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1> SISTEMA DE CONTROL DE PACIENTES UTHH</h1>
+    </header>
+
+    <main>
+        <div class="controls">
+            <p>Consulta la lista actualizada de pacientes registrados en el sistema.</p>
+            <button onclick="cargarPacientes()">Cargar Lista</button>
+        </div>
+
+        <div id="contenedor-pacientes" class="grid-container"></div>
+    </main>
+
+    <script src="api.js"></script>
+</body>
+</html>
